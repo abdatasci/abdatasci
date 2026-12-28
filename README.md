@@ -1,6 +1,6 @@
 # Abdoulie Manneh
 
-**Educator · Founder of [IF Academy](https://intellectfirst.com/) · Web coding enthusiast · Data analytics · Fitness coach**
+**Educator · Founder of [IF Academy](https://intellectfirst.com/) · AI-powered web development · Data analytics · Fitness coach**
 
 Gambian roots. Master’s degrees in Economics (Taiwan) and International Relations (Saint Petersburg State University, Russia). Based in Kostanay, Kazakhstan, building learning experiences that combine education, web technology and real-world practice.
 
@@ -17,8 +17,9 @@ Gambian roots. Master’s degrees in Economics (Taiwan) and International Relati
 
 ## Connect
 
+- [Personal portfolio](https://abdoulie-manneh-portfolio.indigoshore128.chatgpt.site)
 - [LinkedIn](https://www.linkedin.com/in/abdouliemanneh/)
 - [Instagram: @mr_manneh_coach](https://www.instagram.com/mr_manneh_coach/)
 - [IF Academy](https://intellectfirst.com/)
 
-Interested in education technology, interactive design, web development, entrepreneurship and data-informed learning.
+Interested in education technology, interactive design, AI-powered web development, entrepreneurship and data-informed learning.
